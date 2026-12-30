@@ -455,3 +455,5 @@ window.D13_NB = {
   "Community guide: modes and rally pairs; not a controlled D13 measurement.": "Fellesskapsguide: moduser og rallypar; ikke en kontrollert D13-måling.",
   "Rally guide, 6 additional directed pairs (71 total), refined Kirin/Lion/Bull roles and gold/OC trial matrix. New pairs are trial candidates, not a confirmed rally ranking.": "Rallyveileder, 6 nye kombinasjoner med bestemte roller (71 totalt), presiserte Kirin/Lion/Bull-roller og gull/OC-testmatrise. Nye par er testkandidater, ikke en bekreftet rallyrangering."
 };
+
+Object.assign(window.D13_NB,{"Ascension & comparison":"Oppstigning og sammenligning","Compare 31 beasts by ascension and role – max purple versus gold.":"Sammenlign 31 beist etter oppstigning og rolle – maks lilla mot gull.","Compare ascension tiers":"Sammenlign oppstigningstrinn","Compare all 31 beasts by ascension":"Sammenlign alle 31 beist etter oppstigning"});

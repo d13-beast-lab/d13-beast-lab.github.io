@@ -26,3 +26,7 @@ Open `index.html` to preview locally.
 The inventory, chip-image rarity and language selections are stored locally in the visitor’s browser, not sent to a server. There are no forms or tracking mechanisms in the website itself. D13 members who provide combat logs or participate in tests are not named in published reports; use neutral team labels and omit player identifiers.
 
 Evidence labels distinguish tested D13 data, reported external findings and hypotheses. Please do not treat any recommendation as a guaranteed best build or purchase instruction. Original game imagery belongs to its respective owners. D13 is a fan-made community project, not affiliated with IGG.
+
+## Ascension comparison / Aufstiegsvergleich
+
+31 beasts, including six early-game-only hounds and boars. In-game ascension-preview screenshots, 30 December 2026: four skills per beast, stage-specific leader/support values. Compare 0–12 and final emblem (MAX), including rally and garrison direct multipliers and ATK/DEF scaling caps. This is a tooltip comparison, not a DPS simulator. Unknown or ambiguous tooltips remain marked.
