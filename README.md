@@ -7,7 +7,7 @@ A bilingual, unofficial community research guide for *Doomsday: Last Survivors*.
 - 25 beast profiles (epic, legendary and event beasts)
 - 65 documented directed pairings with evidence labels and standard/OC chip alternatives
 - Inheritance and mixed/specialized chip calculator
-- D13 PvE experiments, Cali PvP case study, references and change log
+- D13 PvE experiments, anonymized PvP case study, references and change log
 
 ## Publishing
 
@@ -21,6 +21,6 @@ Open `index.html` to preview locally.
 - `style.css` — mobile-responsive theme and components.
 - `assets/` — profile illustrations and original chip-selector screenshot crops supplied by D13. The four chip sprite sheets cover gold, purple and five fully visible OC variants per element.
 
-The inventory, chip-image rarity and language selections are stored locally in the visitor’s browser, not sent to a server. There are no forms or tracking mechanisms in the website itself.
+The inventory, chip-image rarity and language selections are stored locally in the visitor’s browser, not sent to a server. There are no forms or tracking mechanisms in the website itself. D13 members who provide combat logs or participate in tests are not named in published reports; use neutral team labels and omit player identifiers.
 
 Evidence labels distinguish tested D13 data, reported external findings and hypotheses. Please do not treat any recommendation as a guaranteed best build or purchase instruction. Original game imagery belongs to its respective owners. D13 is a fan-made community project, not affiliated with IGG.
