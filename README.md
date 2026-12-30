@@ -5,7 +5,8 @@ Ein dreisprachiger, nicht offizieller Community-Guide für *Doomsday: Last Survi
 A trilingual, unofficial community research guide for *Doomsday: Last Survivors*.
 
 - 25 beast profiles (epic, legendary and event beasts)
-- 65 documented directed pairings with evidence labels and standard/OC chip alternatives
+- 71 directed pairings with evidence labels and standard/OC chip alternatives
+- Rally & Kirin guide: role-specific benchmarks, standard/OC trial builds and evidence limits
 - Inheritance and mixed/specialized chip calculator
 - D13 PvE experiments, anonymized PvP case study, references and change log
 
