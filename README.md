@@ -19,8 +19,8 @@ Open `index.html` to preview locally.
 - `data.js` — roster, paired-build recommendations and skills (German/English).
 - `app.js` — interface, localized explanations, calculator, test data and references.
 - `style.css` — mobile-responsive theme and components.
-- `assets/` — profile illustrations carried over from the D13 guide.
+- `assets/` — profile illustrations and original chip-selector screenshot crops supplied by D13. The four chip sprite sheets cover gold, purple and five fully visible OC variants per element.
 
-The inventory and language selections are stored locally in the visitor’s browser, not sent to a server. There are no forms or tracking mechanisms in the website itself.
+The inventory, chip-image rarity and language selections are stored locally in the visitor’s browser, not sent to a server. There are no forms or tracking mechanisms in the website itself.
 
 Evidence labels distinguish tested D13 data, reported external findings and hypotheses. Please do not treat any recommendation as a guaranteed best build or purchase instruction. Original game imagery belongs to its respective owners. D13 is a fan-made community project, not affiliated with IGG.
