@@ -20,7 +20,7 @@ Open `index.html` to preview locally.
 - `translations-nb.js` — full Norwegian Bokmål localization of the interface, data and test reports. Names and established combat abbreviations are retained for in-game recognition.
 - `app.js` — interface, localized explanations, calculator, test data and references.
 - `style.css` — mobile-responsive theme and components.
-- `assets/` — profile illustrations and original chip-selector screenshot crops supplied by D13. The four chip sprite sheets cover gold, purple and five fully visible OC variants per element.
+- `assets/` — profile illustrations and original chip-selector screenshot crops supplied by D13. The four chip sprite sheets cover gold, purple and the first five OC variants per element; the supplemental original spine sprite in style.css completes all six OC variants per element.
 
 The inventory, chip-image rarity and language selections are stored locally in the visitor’s browser, not sent to a server. There are no forms or tracking mechanisms in the website itself. D13 members who provide combat logs or participate in tests are not named in published reports; use neutral team labels and omit player identifiers.
 
