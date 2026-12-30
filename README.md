@@ -1,8 +1,8 @@
 # D13 Beast Lab
 
-Ein zweisprachiger, nicht offizieller Community-Guide für *Doomsday: Last Survivors*.
+Ein dreisprachiger, nicht offizieller Community-Guide für *Doomsday: Last Survivors*.
 
-A bilingual, unofficial community research guide for *Doomsday: Last Survivors*.
+A trilingual, unofficial community research guide for *Doomsday: Last Survivors*.
 
 - 25 beast profiles (epic, legendary and event beasts)
 - 65 documented directed pairings with evidence labels and standard/OC chip alternatives
@@ -17,6 +17,7 @@ Open `index.html` to preview locally.
 ## Maintenance
 
 - `data.js` — roster, paired-build recommendations and skills (German/English).
+- `translations-nb.js` — full Norwegian Bokmål localization of the interface, data and test reports. Names and established combat abbreviations are retained for in-game recognition.
 - `app.js` — interface, localized explanations, calculator, test data and references.
 - `style.css` — mobile-responsive theme and components.
 - `assets/` — profile illustrations and original chip-selector screenshot crops supplied by D13. The four chip sprite sheets cover gold, purple and five fully visible OC variants per element.
