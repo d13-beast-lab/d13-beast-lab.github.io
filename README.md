@@ -1,1 +1,26 @@
-# d13-beast-lab
+# D13 Beast Lab
+
+Ein zweisprachiger, nicht offizieller Community-Guide für *Doomsday: Last Survivors*.
+
+A bilingual, unofficial community research guide for *Doomsday: Last Survivors*.
+
+- 25 beast profiles (epic, legendary and event beasts)
+- 65 documented directed pairings with evidence labels and standard/OC chip alternatives
+- Inheritance and mixed/specialized chip calculator
+- D13 PvE experiments, Cali PvP case study, references and change log
+
+## Publishing
+
+This is a static website: no build step, backend, paid service, or external runtime dependencies. GitHub Pages can serve it from the `main` branch, repository root (`/`).
+Open `index.html` to preview locally.
+
+## Maintenance
+
+- `data.js` — roster, paired-build recommendations and skills (German/English).
+- `app.js` — interface, localized explanations, calculator, test data and references.
+- `style.css` — mobile-responsive theme and components.
+- `assets/` — profile illustrations carried over from the D13 guide.
+
+The inventory and language selections are stored locally in the visitor’s browser, not sent to a server. There are no forms or tracking mechanisms in the website itself.
+
+Evidence labels distinguish tested D13 data, reported external findings and hypotheses. Please do not treat any recommendation as a guaranteed best build or purchase instruction. Original game imagery belongs to its respective owners. D13 is a fan-made community project, not affiliated with IGG.
