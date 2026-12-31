@@ -48,3 +48,32 @@
 .chip-photo.oc-spine.water { background-position:33.333333% 0%; }
 .chip-photo.oc-spine.grass { background-position:66.666667% 0%; }
 .chip-photo.oc-spine.physical { background-position:100% 0%; }
+
+/* Mode-specific evidence: visible text and icon in addition to colour. */
+.evidence-guide{margin:1rem 0 1.4rem;padding:1rem;border:1px solid #536571;border-radius:12px;background:#172229}
+.evidence-guide h3{margin:0 0 .85rem;font-size:1.04rem}
+.evidence-levels{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.65rem 1rem}
+.evidence-levels>div{min-width:0}
+.evidence-levels p{margin:.35rem 0 0;color:var(--muted);font-size:.86rem}
+.garrison-badge{display:inline-flex;align-items:center;font-size:.86rem;line-height:1.35;font-weight:800;border:1px solid currentColor;border-radius:6px;padding:.3rem .55rem;white-space:normal;overflow-wrap:anywhere;max-width:100%}
+.garrison-badge.confirmed{color:#a2e8b3;background:#1a3b2b}
+.garrison-badge.observed{color:#b0d7ff;background:#18384b}
+.garrison-badge.theory{color:#ffdc91;background:#3f321b}
+.garrison-badge.unverified{color:#ffb4a9;background:#432822}
+.evidence-chip-warning{margin:1rem 0 0;border-top:1px solid var(--line);padding-top:.75rem;color:#ffe1a0;font-weight:650;font-size:.86rem}
+.garrison-evidence-note{border-left:3px solid #8cc9f4;background:#152b3a;padding:.7rem .8rem;margin:.5rem 0 .8rem;border-radius:6px;font-size:.88rem}
+.garrison-evidence-note.confirmed{border-color:#a2e8b3;background:#1a3427}
+.garrison-evidence-note.theory{border-color:#ffdc91;background:#302a1f}
+.garrison-evidence-note.unverified{border-color:#ffb4a9;background:#35251f}
+.garrison-evidence-note p{margin:.25rem 0;line-height:1.45}
+.garrison-evidence-note strong{color:var(--ink)}
+.garrison-evidence-note .chip-trial-label{color:#ffe1a0;font-weight:750;margin:.55rem 0 0}
+.pair-evidence-group{margin:1.5rem 0 2rem}
+.pair-evidence-group h2{margin:0 0 .3rem;font-size:1.3rem}
+.pair-evidence-group .group-desc{margin:0 0 1rem;color:var(--muted)}
+.group-count{font-size:.85em;color:var(--muted);font-weight:500}
+.pair-evidence-group.trial{border-top:2px solid #977039;padding-top:1.15rem}
+.pair-evidence-group.trial h2{color:#ffdc91}
+.garrison-card.unverified{border-color:#9c554a}
+.garrison-card.theory{border-color:#887043}
+@media(max-width:560px){.evidence-levels{grid-template-columns:1fr}.evidence-guide{padding:.75rem}.garrison-badge{font-size:.82rem}}
