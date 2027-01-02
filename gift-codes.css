@@ -1,0 +1,15 @@
+.gift-page .gift-body{display:grid;gap:1.35rem}
+.gift-page .gift-notice{border-left:3px solid var(--gold);background:var(--panel);padding:.8rem 1rem;border-radius:4px;color:var(--muted)}
+.gift-page .gift-group{display:grid;gap:.8rem}
+.gift-page .gift-group summary{cursor:pointer;color:var(--muted);font-weight:750;margin-bottom:.75rem}
+.gift-page .gift-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr));gap:.9rem}
+.gift-page .gift-card{display:grid;gap:.5rem;padding:1rem;background:var(--panel);border:1px solid var(--line);border-left:3px solid var(--green);border-radius:8px;min-width:0}
+.gift-page .gift-uncertain{border-left-color:var(--orange)}
+.gift-page .gift-expired{border-left-color:var(--muted)}
+.gift-page .gift-expired code{text-decoration:line-through;color:var(--muted)}
+.gift-page .gift-card-top{display:flex;align-items:center;justify-content:space-between;gap:.6rem;flex-wrap:wrap}
+.gift-page .gift-card-top code{font-size:clamp(.95rem,3vw,1.3rem);font-weight:800;letter-spacing:.015em;overflow-wrap:anywhere;color:var(--gold)}
+.gift-page .gift-card-top button{padding:.45rem .7rem}
+.gift-page .gift-card p,.gift-page .gift-sources{font-size:.92rem;overflow-wrap:anywhere}
+.gift-page .gift-sources{color:var(--muted)}
+.gift-page .gift-how{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:1rem;display:grid;gap:.65rem}

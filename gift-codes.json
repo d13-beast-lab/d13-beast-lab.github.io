@@ -1,0 +1,85 @@
+{
+  "lastChecked": "2027-01-02",
+  "codes": [
+    {
+      "code": "DLSXMAS2026",
+      "status": "reported",
+      "expiresAt": "2027-01-31T23:59:59Z",
+      "event": {
+        "de": "Weihnachten 2026",
+        "en": "Christmas 2026",
+        "nb": "Jul 2026"
+      },
+      "sources": [
+        "https://doomsday.quest/gift-codes/",
+        "https://genzgamecode.com/games/doomsday-last-survivors/"
+      ]
+    },
+    {
+      "code": "DLSDUNE3",
+      "status": "reported",
+      "expiresAt": "2027-02-17T23:59:59Z",
+      "event": {
+        "de": "Dune-Kollaboration",
+        "en": "Dune collaboration",
+        "nb": "Dune-samarbeidet"
+      },
+      "sources": [
+        "https://doomsday.quest/gift-codes/",
+        "https://loot.hk/codes/doomsday-last-survivors"
+      ]
+    },
+    {
+      "code": "DLSZOMBIE",
+      "status": "uncertain",
+      "expiresAt": null,
+      "event": {
+        "de": "Älterer Code",
+        "en": "Older code",
+        "nb": "Eldre kode"
+      },
+      "sources": [
+        "https://genzgamecode.com/games/doomsday-last-survivors/"
+      ]
+    },
+    {
+      "code": "DLS001",
+      "status": "uncertain",
+      "expiresAt": null,
+      "event": {
+        "de": "Älterer Code",
+        "en": "Older code",
+        "nb": "Eldre kode"
+      },
+      "sources": [
+        "https://genzgamecode.com/games/doomsday-last-survivors/"
+      ]
+    },
+    {
+      "code": "THX2ALL2026WCS",
+      "status": "uncertain",
+      "expiresAt": null,
+      "event": {
+        "de": "Weltmeisterschaft 2026 · ggf. kontobeschränkt",
+        "en": "World Championship 2026 · possible account restrictions",
+        "nb": "VM 2026 · mulige kontobegrensninger"
+      },
+      "sources": [
+        "https://doomsday.quest/gift-codes/"
+      ]
+    },
+    {
+      "code": "DLSWORLDRECORD",
+      "status": "expired",
+      "expiresAt": "2026-12-31T23:59:59Z",
+      "event": {
+        "de": "Weltrekord 2026",
+        "en": "World record 2026",
+        "nb": "Verdensrekord 2026"
+      },
+      "sources": [
+        "https://doomsday.quest/gift-codes/"
+      ]
+    }
+  ]
+}
