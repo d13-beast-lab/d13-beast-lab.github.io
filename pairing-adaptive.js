@@ -152,7 +152,7 @@ function chipText(q,r,seq){
 function trial(q){
  const types=trigger[q.b]||"";
  const stageA=stageOf(q.a),stageB=stageOf(q.b);
- let v=variants[keyOf(q)];
+ let v=q.trialVariant||variants[keyOf(q)];
  const has=four(q.x).concat(four(q.y));
  if(!v&&stageA!==null&&stageB!==null&&types.length===1&&!has.includes(types)){
    const primary=[...q.x].find(k=>k!==types)||"K";
